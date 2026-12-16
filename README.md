@@ -1,5 +1,3 @@
-# DT-Coating-Control-Centre
-open-source Protective Coating Planning, Calculation &amp; Quality Assurance Tool.
 # DT Coating Control Centre
 
 **A browser-based protective coating planning, calculation and quality-assurance tool by Dynamic Technologies (Pvt) Ltd.**
@@ -294,7 +292,7 @@ These are proposed development opportunities, not features currently included in
 
 The DT Coating Control Centre is intended to support protective coating planning and quality assurance for industrial steelwork, tanks, road tankers, trailers, machinery and fabricated structures.
 
-Website: https://www.dynamictecsl.com/
+Website: #
 
 ---
 
